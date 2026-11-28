@@ -4,7 +4,7 @@ This repository accompanies our paper on urban mobility resilience under extreme
 
 ## About the Data
 
-The CSV files included in `san_jose_pipeline/` are **processed sample data prepared by us**, not the original vendor data. They are derived from a commercial human-mobility dataset and have been de-identified before release: all original vendor identifiers and directly identifying information have been removed. The samples preserve the structure, fields, and format needed for other researchers to understand and verify the data processing workflow, so the pipeline can be run and the paper's results replicated end-to-end.
+The CSV files included in `san_jose_pipeline/` are **processed sample data prepared by us**, not the original vendor data. They are derived from an anonymized commercial human-mobility dataset and have been de-identified before release: all original vendor identifiers and directly identifying information have been removed. The samples preserve the structure, fields, and format needed for other researchers to understand and verify the data processing workflow, so the pipeline can be run and the paper's results replicated end-to-end.
 
 The full underlying dataset is licensed and cannot be redistributed here. Researchers who need the complete data should obtain it directly from the original provider.
 
