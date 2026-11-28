@@ -1,6 +1,12 @@
 # Urban Mobility Data Analysis Pipeline
 
-This repository accompanies our paper on urban mobility resilience under extreme disasters. The `san_jose_pipeline/` section provides the complete code and private vendor datasets to reproduce the empirical results (degree distribution `pk` and net inflow distribution `px`) presented in the paper. You can run the pipeline on the included datasets to verify and replicate the figures reported in our study.
+This repository accompanies our paper on urban mobility resilience under extreme disasters. The `san_jose_pipeline/` section provides the complete code and processed sample datasets to reproduce the empirical results (degree distribution `pk` and net inflow distribution `px`) presented in the paper. You can run the pipeline on the included samples to verify and replicate the figures reported in our study.
+
+## About the Data
+
+The CSV files included in `san_jose_pipeline/` are **processed sample data prepared by us**, not the original vendor data. They are derived from a commercial human-mobility dataset (vendor) and have been de-identified before release: all original vendor identifiers and directly identifying information have been removed. The samples preserve the structure, fields, and format needed for other researchers to understand and verify the data processing workflow, so the pipeline can be run and the paper's results replicated end-to-end.
+
+The full underlying dataset is licensed and cannot be redistributed here. Researchers who need the complete data should obtain it directly from the original provider.
 
 ## Directory Structure
 
@@ -8,9 +14,9 @@ This repository accompanies our paper on urban mobility resilience under extreme
 .
 ├── san_jose_pipeline/          # San Jose data processing pipeline
 │   ├── san_jose_pipeline.py    # Main processing script
-│   ├── CA_SanJose_08-14.csv    # vendor raw data (pre-disaster)
-│   ├── CA_SanJose_08-21.csv    # vendor raw data (during disaster)
-│   ├── CA_SanJose_08-28.csv    # vendor raw data (post-disaster)
+│   ├── CA_SanJose_08-14.csv    # De-identified processed sample data (pre-disaster)
+│   ├── CA_SanJose_08-21.csv    # De-identified processed sample data (during disaster)
+│   ├── CA_SanJose_08-28.csv    # De-identified processed sample data (post-disaster)
 │   └── output/                 # Output directory (auto-generated)
 │
 └── fig4-plot-code/             # Figure 4 plotting code
