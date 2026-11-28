@@ -1,6 +1,6 @@
 """
 San Jose 数据流整合 Pipeline
-从 vendor 原始 CSV 出发，计算 Aij → pk → px。
+从原始输入 CSV 出发，计算 Aij → pk → px。
 """
 import json
 import os
@@ -30,7 +30,7 @@ INPUT_FILES = {
 # 逻辑来源: 48.CA_data.py (Santa Cruz) + 6.get_Aij_dict.py (Dallas)
 # ============================================================
 def compute_aij(file_path, city='San Jose'):
-    """从 vendor CSV 计算 CBG-CBG 交互矩阵 Aij"""
+    """从输入 CSV 计算 CBG-CBG 交互矩阵 Aij"""
     print(f"  读取 CSV: {os.path.basename(file_path)} ...")
     df = pd.read_csv(file_path, usecols=[
         'city', 'poi_cbg', 'placekey',
